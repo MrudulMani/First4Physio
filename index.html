@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First4Physio | Premium Physiotherapy & Rehabilitation Clinic Bangalore</title>
+  <meta name="description" content="Restore your motion and reclaim your life at First4Physio. Led by Dr. Shanthi S. Karthik, we provide world-class, personalized physiotherapy in Mahadevapura, Bangalore.">
+  <meta name="keywords" content="Physiotherapy, Physiotherapist Bangalore, Rehab clinic, Pain management, Sports injury rehabilitation, Dr. Shanthi Karthik, First4Physio, Mahadevapura">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- Three.js Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  
+  <!-- Main JavaScript File -->
+  <script src="index.js" defer></script>
+</head>
+<body>
+
+  <!-- Custom Cursor Effect -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-glow" id="customCursorGlow"></div>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-area">
+        <img src="logo.png" alt="First4Physio Logo" class="nav-logo">
+        <span class="logo-text">First<span class="accent-color">4</span>Physio</span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="booking.html" class="nav-link">Contact & Book</a>
+        <a href="booking.html" class="btn btn-primary btn-mobile-cta">Book Appointment</a>
+      </nav>
+      
+      <div class="header-ctas">
+        <a href="tel:09900147506" class="contact-circle-btn" aria-label="Call First4Physio">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="booking.html" class="btn btn-primary">Book Appointment</a>
+      </div>
+
+      <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <!-- 3D Canvas Spine Background -->
+    <div class="canvas-container">
+      <canvas id="canvas3d"></canvas>
+    </div>
+    
+    <div class="container hero-container">
+      <div class="hero-content">
+        <!-- Evident Physio Badges -->
+        <div class="hero-badges-wrapper reveal-text">
+          <div class="hero-clinic-badge blue">
+            <i class="fa-solid fa-bone"></i>
+            <span>Orthopedic Rehab</span>
+          </div>
+          <div class="hero-clinic-badge purple">
+            <i class="fa-solid fa-person-running"></i>
+            <span>Sports Physiotherapy</span>
+          </div>
+          <div class="hero-clinic-badge">
+            <i class="fa-solid fa-heart-pulse"></i>
+            <span>Pain Relief Clinic</span>
+          </div>
+        </div>
+
+        <span class="badge reveal-text">First4Physio Physiotherapy clinic</span>
+        <h1 class="hero-title reveal-text">
+          Restore <span class="gradient-text">Movement</span>.<br>
+          Rebuild <span class="gradient-text-alt">Strength</span>.
+        </h1>
+        <p class="hero-subtitle reveal-text">
+          Targeted orthopedic, neurological, and sports injury therapies designed around your biomechanics. Recover faster under the direct clinical guidance of Dr. Shanthi S. Karthik.
+        </p>
+        <div class="hero-actions reveal-text">
+          <a href="booking.html" class="btn btn-primary btn-lg">Book Consultation</a>
+          <a href="services.html" class="btn btn-secondary btn-lg">View Specialized Therapies</a>
+        </div>
+      </div>
+      
+      <div class="hero-scroll-indicator">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll to Explore</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-user-check"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number">10K+</h3>
+          <p class="stat-label">Patients Healed</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-user-doctor"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number">15+</h3>
+          <p class="stat-label">Years Experience</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number">4.9</h3>
+          <p class="stat-label">Google Rating</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+        <div class="stat-info">
+          <h3 class="stat-number">100%</h3>
+          <p class="stat-label">Care Commitment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Summary Section -->
+  <section id="services-summary" class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">OUR SPECIALTIES</span>
+        <h2 class="section-title reveal-text">Specialized Clinical Care</h2>
+        <p class="section-description">
+          We leverage evidence-based physiotherapeutic interventions to relieve stiffness, correct postures, and accelerate muscle and joint healing.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card" data-tilt>
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fa-solid fa-house-medical"></i></div>
+          <h3 class="service-title">Pain Management</h3>
+          <p class="service-desc">Targeted therapeutic plans to relieve chronic neck, back, joints, shoulder, and wrist stiffness.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-chevron-right"></i> Cervical & Lumbar Relief</li>
+            <li><i class="fa-solid fa-chevron-right"></i> Joint Mobilizations</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card" data-tilt>
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fa-solid fa-person-running"></i></div>
+          <h3 class="service-title">Sports Injury Rehab</h3>
+          <p class="service-desc">Biomechanical evaluation and performance-focused recovery programs to get athletes back in action.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-chevron-right"></i> Kinesio Taping & Bracing</li>
+            <li><i class="fa-solid fa-chevron-right"></i> Range of Motion Rebuilding</li>
+          </ul>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card" data-tilt>
+          <div class="card-glow"></div>
+          <div class="service-icon"><i class="fa-solid fa-brain"></i></div>
+          <h3 class="service-title">Paralysis Care</h3>
+          <p class="service-desc">Neurological rehabilitation supporting motor recovery for strokes, slip discs, and spinal path corrections.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-chevron-right"></i> Motor Re-Learning Program</li>
+            <li><i class="fa-solid fa-chevron-right"></i> Posture and Gait Corrections</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-summary-btn-box reveal-text">
+        <a href="services.html" class="btn btn-secondary btn-lg">View All Specialized Therapies</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Summary Section -->
+  <section id="about-summary" class="about-section">
+    <div class="container about-grid">
+      <!-- Portrait Column -->
+      <div class="about-image-container reveal-text">
+        <div class="about-image-border"></div>
+        <img src="dr_shanthi.jpg" alt="Dr. Shanthi S. Karthik, Lead Physiotherapist at First4Physio" class="about-image">
+        <div class="image-label">
+          <h4>Dr. Shanthi S. Karthik</h4>
+          <p>Lead Physiotherapist</p>
+        </div>
+      </div>
+      
+      <!-- Content Column -->
+      <div class="about-content">
+        <span class="badge">CLINICAL EXCELLENCE</span>
+        <h2 class="section-title reveal-text">One-on-One Recovery Focused on Clinical Precision</h2>
+        <p class="about-lead reveal-text">
+          Under the expert guidance of Dr. Shanthi S. Karthik (BPT, MPT), First4Physio provides evidence-based recovery paths for patients across Bangalore.
+        </p>
+        <p class="about-body reveal-text">
+          Our methodology focuses on the biomechanics of movement. We don't just treat the symptoms; we analyze muscle patterns, postural shifts, and movement triggers to restore complete structural alignment and prevent pain recurrence.
+        </p>
+        
+        <div class="about-highlights reveal-text">
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div>
+              <h5>Evidence-Based Rehab</h5>
+              <p>We use clinically validated treatments tailored to your exact condition.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div>
+              <h5>Focused Direct Attention</h5>
+              <p>Private treatment rooms with dedicated, individualized care.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px;" class="reveal-text">
+          <a href="about.html" class="btn btn-secondary">Read Dr. Shanthi's Profile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Summary -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">PATIENT STORIES</span>
+        <h2 class="section-title reveal-text">What Our Patients Say</h2>
+        <p class="section-description">
+          Read real reviews from individuals who recovered their mobility and returned to an active lifestyle with our clinical support.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal-text">
+          <div class="stars-row">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "I had severe lower back pain that kept radiating down my legs due to a slip disc. Dr. Shanthi diagnosed the core issue and guided me through daily exercises. I am completely pain-free now without any surgery!"
+          </p>
+          <div class="reviewer-row">
+            <div class="reviewer-avatar">RA</div>
+            <div>
+              <h5 class="reviewer-name">Rahul Ananth</h5>
+              <span class="reviewer-condition">Lower Back / Slip Disc Rehab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-text">
+          <div class="stars-row">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Dr. Shanthi's rehab for my post-ligament tear recovery was exceptional. The combination of structural stretching, dry needling, and sports reconditioning has helped me play football again."
+          </p>
+          <div class="reviewer-row">
+            <div class="reviewer-avatar">MS</div>
+            <div>
+              <h5 class="reviewer-name">Manish Sharma</h5>
+              <span class="reviewer-condition">Sports Ligament Tear (ACL)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-text">
+          <div class="stars-row">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "First4Physio was a blessing for my mother's post-stroke rehabilitation. They were extremely patient, caring, and professional. Her shoulder movement and leg coordination have improved drastically."
+          </p>
+          <div class="reviewer-row">
+            <div class="reviewer-avatar">SM</div>
+            <div>
+              <h5 class="reviewer-name">Savitha Murthy</h5>
+              <span class="reviewer-condition">Stroke & Paralysis Care</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact Section -->
+  <section id="contact-summary" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">CONNECT WITH US</span>
+        <h2 class="section-title reveal-text">Get in Touch with our Staff</h2>
+        <p class="section-description">
+          Located centrally in Mahadevapura near Blue Dart. Reach out to schedule or drop us your medical queries.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details -->
+        <div class="contact-info-panel reveal-text">
+          <h3 class="panel-title">Clinic Details</h3>
+          
+          <div class="info-link-wrapper">
+            <a href="tel:09900147506" class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-details">
+                <span class="info-label">Call / WhatsApp</span>
+                <span class="info-value">09900147506</span>
+              </div>
+            </a>
+            
+            <a href="https://maps.app.goo.gl/b4ijNs3AMoPbcLHr6" target="_blank" rel="noopener noreferrer" class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div class="info-details">
+                <span class="info-label">Address</span>
+                <span class="info-value">
+                  C. Narayanaappa Complex,<br>
+                  Maheshwaramma Temple Road,<br>
+                  Mahadevapura, Bangalore - 560048
+                </span>
+              </div>
+            </a>
+            
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="info-details">
+                <span class="info-label">Operating Hours</span>
+                <span class="info-value">
+                  Mon – Sat: 9:00 AM – 12:00 PM<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5:00 PM – 7:45 PM<br>
+                  Sunday: Closed
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="map-container">
+            <iframe 
+              src="https://maps.google.com/maps?q=First4Physio%20Physiotherapy%20clinic,%20Mahadevapura,%20Bangalore&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="180" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="First4Physio Clinic Location Map">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-panel reveal-text">
+          <h3 class="panel-title">Send a Quick Message</h3>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="formName">Full Name</label>
+                <input type="text" id="formName" name="name" required placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="formPhone">Phone Number</label>
+                <input type="tel" id="formPhone" name="phone" required placeholder="09900147506">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="formEmail">Email Address</label>
+              <input type="email" id="formEmail" name="email" placeholder="john@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="formMessage">Describe your symptoms / requirements</label>
+              <textarea id="formMessage" name="message" rows="4" required placeholder="Describe pain levels or rehabilitation needs..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+            <div id="formFeedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo-area">
+          <img src="logo.png" alt="First4Physio Logo" class="footer-logo">
+          <span class="logo-text">First<span class="accent-color">4</span>Physio</span>
+        </a>
+        <p class="brand-desc">
+          Professional pain management and biomechanical physiotherapy care designed to return your body to dynamic health.
+        </p>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="booking.html">Contact & Book</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Stay Connected</h4>
+        <div class="social-icons">
+          <a href="https://maps.app.goo.gl/b4ijNs3AMoPbcLHr6" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"><i class="fa-brands fa-google"></i></a>
+          <a href="tel:09900147506" aria-label="Call Us"><i class="fa-solid fa-phone"></i></a>
+          <a href="https://wa.me/919900147506?text=Hi%20First4Physio%2C%20I%20would%20like%20to%20book%20a%20physiotherapy%20appointment." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+        <p class="footer-location-text">
+          C. Narayanaappa Complex, Mahadevapura, Bangalore
+        </p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>&copy; 2026 First4Physio Physiotherapy Clinic. All rights reserved.</p>
+        <p>Website designed for premium clinical outreach.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
